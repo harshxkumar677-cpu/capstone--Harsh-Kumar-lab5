@@ -51,6 +51,3 @@ capstone-naman-lab5/
 └── images/        (SVG illustrations for hero, categories, restaurants, dishes, avatars)
 ```
 
-## Notes
-
-The images are lightweight SVG illustrations so the site works fully offline. You can replace them with real food photos (for example from Unsplash) by changing the `src` of the `<img>` tags.
